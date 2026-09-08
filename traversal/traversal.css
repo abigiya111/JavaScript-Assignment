@@ -14,8 +14,16 @@ body {
 
     padding-top: 60px;
 }
+.container {
+    background-color: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
 
 h1 {
+    text-align: center;
     margin-bottom: 30px;
     color: #333;
 }
@@ -33,6 +41,9 @@ li {
     border-radius: 8px;
 
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-
+    
     font-size: 18px;
+}
+li:hover {
+    background-color: #e5e5e5;
 }

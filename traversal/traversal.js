@@ -12,7 +12,12 @@ const nextItem = item.nextElementSibling;
 }
 const items = document.querySelectorAll("li");
 
-showNextItem(items[0]);
-showNextItem(items[1]);
-showNextItem(items[2]);
-showNextItem(items[3]);
+items.forEach(function(item) {
+
+    item.addEventListener("click", function() {
+
+        showNextItem(item);
+
+    });
+
+});
